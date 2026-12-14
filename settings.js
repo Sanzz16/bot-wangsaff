@@ -12,7 +12,7 @@ global.prefix        = '.'
 
 // ---- Login WhatsApp ----
 global.sessionName   = 'session'              // nama folder sesi login (jangan diubah kalau bot sudah login)
-global.pairingNumber = '6288210366265'                     // nomor WA bot untuk pairing code, mis. '628123456789' (kosong = ditanya di console, hanya kalau belum login)
+global.pairingNumber = '6288976765482'                     // nomor WA bot untuk pairing code, mis. '628123456789' (kosong = ditanya di console, hanya kalau belum login)
 global.pairingCode   = 'SANZXMZZ'             // kode pairing kustom: tepat 8 huruf/angka (A-Z, 0-9) → tampil VANN-XONE. Kosong/tidak valid = kode acak dari WhatsApp
 
 // ════════════════════════════════════════════════════════════════
